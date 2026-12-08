@@ -1,108 +1,4 @@
-# Natural Language Processing (NLP)
-
-## NLP Checklist
-
-There is an NLP checklist given in [1] and project guide in [2].
-
-### NLP Python Libraries
-
-- spacy
-- NLTK
-- genism
-- lexnlp
-- Holmes
-- Pytorch-Transformers
-
-### Text Preprocessing
-
-Text Preprocessing is the data cleaning process for an NLP application.
-
-When we are dealing with text removing null values and imputing them with mean and median isn’t enough.
-
-- Removing punctuations like . , ! $( ) * % @
-- Removing URLs
-- Conver to Lowercase
-- Converting numbers into words / removing numbers
-
-Some code examples using NLTK are given for the following:
-
-- Removing Stop words
-- Tokenization
-- Stemming
-- Lemmatization
-- Part-of-Speech Tagging
-
-### Word Embeddings
-
-Word Embeddings are used to convert the text into a vector of numerical values. The dimensions differ for each model.
-
-Word Embeddings help in faster calculations and reduce storage space.
-
-There are two types of word embeddings: Context-less and Context-driven.
-
-#### Context-Less Word Embeddings
-
-These models are used to convert each word to vector without taking into what situation the text was written.
-
-They focus more on the statistical part of the sentence structure rather than the context.
-
-TF-IDF uses how many times (frequency) a word is used in a sentence and gives priority accordingly.
-
-- Term Frequency-Inverse Document Frequency (TF-IDF)
-- Word2Vec
-- GloVe
-
-#### Context-Driven Word Embeddings
-
-Context-Driven Word Embeddings holds the context of the sentence together.
-
-These models will be able to differentiate between the nuances of how a single word can be used in different contexts.
-
-This drastically increases the model’s understanding of the data compared to Context-less Word Embeddings.
-
-- Elmo
-- OpenAI GPT
-- BERT
-- RoBERTa
-- ALBERT
-- ELECTRA
-- Distil BERT
-- XLNet
-
-Pre-trained word embeddings:
-
-- Word2Vec (Google, 2013), uses Skip Gram and CBOW
-- Vectors trained on Google News (1.5GB)
-- Stanford Named Entity Recognizer (NER)
-- LexPredict: pre-trained word embedding models for legal or regulatory text
-
-### Text Similarity
-
-Text Similarity means to find out how similar sentences or words are (King and Male), (Queen, Female, Mother. These groups are similar to each other this can be found out using text similarity.
-
-Note: The words have to be converted to vectors using any of the models above to find the similarity.
-
-1. Euclidean distance
-2. Cosine Similarity
-
-### Named Entity Recognition
-
-NER is the process to find the important labels that are present in the text.
-
-### Deep Learning Models for NLP
-
-- Seq2Seq Models
-- RNN
-- N-gram Language Models
-- LSTM
-
-## NLP Projects
-
-[5 Amazing Ideas For Your Next NLP Project](https://medium.com/pythoneers/5-amazing-ideas-for-your-next-nlp-project-97eb14ebb38)
-
-[Python Chatbot Project](https://data-flair.training/blogs/python-chatbot-project/)
-
-[10 Exciting Project Ideas Using Large Language Models (LLMs) for Your Portfolio](https://towardsdatascience.com/10-exciting-project-ideas-using-large-language-models-llms-for-your-portfolio-970b7ab4cf9e)
+# Large Language Model (LLM)
 
 ## LLM Tools
 
@@ -197,16 +93,40 @@ By adopting this approach, we shift from prescribing every detail to fostering a
 
 [Machine Bullshit: Why AI Systems Care More About Sounding Good Than Being Right](https://pub.towardsai.net/machine-bullshit-why-ai-systems-care-more-about-sounding-good-than-being-right-052f88dd5d6d)
 
+## Microsoft AI playbook
+
+The Artificial Intelligence (AI) Playbook provides enterprise software engineers with solutions, capabilities, and code developed to solve real-world AI problems [2].
+
+### Working with Large Language Models (LLMs)
+
+- Defining and understanding LLM evaluation metrics
+- Evaluating the performance of LLM summarization prompts
+- Security plan for Large Language Model applications
+
+### Generative AI solutions
+
+- Creating production-ready GenAI applications
+- Design and implementation of GenAI Gateway
+- Azure OpenAI cost optimization
+
+## LLM Projects
+
+[Python Chatbot Project](https://data-flair.training/blogs/python-chatbot-project/)
+
+[10 Exciting Project Ideas Using Large Language Models (LLMs) for Your Portfolio](https://towardsdatascience.com/10-exciting-project-ideas-using-large-language-models-llms-for-your-portfolio-970b7ab4cf9e)
+
 ## References
 
-[1]: [NLP Cheatsheet](https://medium.com/javarevisited/nlp-cheatsheet-2b19ebcc5d2e)
-
-[2]: [LLMs Project Guide: Key Considerations](https://learn.microsoft.com/en-us/ai/playbook/technology-guidance/generative-ai/getting-started/llmops-checklist)
+[2]: [AI Playbook](https://learn.microsoft.com/en-us/ai/playbook/)
 
 [3]: [Integrating Language Models into Existing Software Systems](https://www.kdnuggets.com/integrating-language-models-into-existing-software-systems)
 
 [4]: [LLMs - A Ghost in the Machine](https://zacksiri.dev/posts/llms-a-ghost-in-the-machine/)
 
-----------
+-----
 
 [Monitoring unstructured data for LLM and NLP](https://towardsdatascience.com/monitoring-unstructured-data-for-llm-and-nlp-efff42704e5b?source=rss----7f60cf5620c9---4)
+
+[Table Chunking for RAG: One Chunk per Row](https://pub.towardsai.net/table-chunking-for-rag-one-chunk-per-row-fc3cfc4b35ef)
+
+[PDF Parsing Methods for RAG: Which One for Which Document](https://pub.towardsai.net/pdf-parsing-methods-for-rag-which-one-for-which-document-23ffee63530a)

@@ -1,4 +1,13 @@
-# Data Pipelines
+# Pipelines
+
+Here are the common types of machine learing pipeline:
+
+- Data Pipeline
+- ML Pipeline
+- Modeling Pipeline
+- Pandas Pipeline
+- Scikit-learn Pipeline
+- MLOps Pipelines
 
 ## What is a Data Pipeline?
 
@@ -418,7 +427,17 @@ The scikit-learn pipelines are estimators, so we can save them with all the prep
 
 [12]: [Creating Automated Data Cleaning Pipelines Using Python and Pandas](https://www.kdnuggets.com/creating-automated-data-cleaning-pipelines-using-python-and-pandas)
 
-----------
+-----
+
+[The Power of Pipelines](https://machinelearningmastery.com/the-power-of-pipelines/)
+
+[5 Tips for Building Scalable Data Pipelines](https://www.kdnuggets.com/5-tips-for-building-scalable-data-pipelines)
+
+[The Evolution of Data Pipelines](https://dzone.com/articles/the-evolution-of-data-pipelines)
+
+[dbt: Codify and Automate Transformation of Data in Your Data Warehouse](https://medium.com/mlearning-ai/dbt-codify-and-automate-transformation-of-data-in-your-data-warehouse-39ac2d9cfd2a)
+
+-----
 
 [Is Your Machine Learning Pipeline as Efficient as it Could Be?](https://www.kdnuggets.com/is-your-machine-learning-pipeline-as-efficient-as-it-could-be)
 

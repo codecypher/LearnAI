@@ -36,7 +36,7 @@ Here is a simple JSON prompt example [2]:
 
 Here is a Markdown prompt example [2]:
 
-```md
+```markdown
     # Task
     Provide details for each movie
 
