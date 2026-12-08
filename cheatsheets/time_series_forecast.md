@@ -1,24 +1,6 @@
 # Time Series Forecasting
 
-TODO:
-
-- Visualize a time series
-- Plot the time series
-- Pipelines
-- Kedro
-- Dataprep
-- AutoML
-- MLflow
-- Review Chapter 11 Time Series of "Python for Data Analysis"
-
-- Review notes and references on Data Pipelines
-- Review notes and tips on time series data prep
-
-- Using Keras model with scikit-learn
-- Speedup TensorFlow Training
-- Improve Tensorflow Performance
-- Keras GPU Performance
-
+TODO: Add some introductory content here on time series forecasting
 
 ## Background
 
@@ -27,8 +9,6 @@ TODO:
 [How to Load and Explore Time Series Data in Python](https://machinelearningmastery.com/load-explore-time-series-data-python/)
 
 [Mini-Course on Long Short-Term Memory Recurrent Neural Networks with Keras](https://machinelearningmastery.com/long-short-term-memory-recurrent-neural-networks-mini-course/)
-
-
 
 ## Describing vs Predicting
 
@@ -44,7 +24,6 @@ TODO: Add table for time series analysis vs forecasting from Thesis presentation
 
 We have different goals depending on whether we are interested in understanding a dataset or making predictions:
 
-
 ### Time Series Analysis
 
 - When using classical statistics, the primary concern is the analysis of time series.
@@ -54,7 +33,6 @@ We have different goals depending on whether we are interested in understanding 
 - TSA seeks the **Why** behind the time series dataset which often involves making assumptions about the form of the data and decomposing the time series into constituent components.
 
 - The quality of a descriptive model is determined by how well it describes _all_ available data and the interpretation it provides to better inform the problem domain.
-
 
 ### Time Series Forecasting (TSF)
 
@@ -67,10 +45,6 @@ We have different goals depending on whether we are interested in understanding 
 - An important distinction in forecasting is that the future is completely unavailable and must only be estimated from what has already happened.
 
 - Time series analysis can be used to remove trend and/or seasonality components which can help with forecasting.
-
-
-----------
-
 
 ### 11 Time Series
 
@@ -86,6 +60,7 @@ We have different goals depending on whether we are interested in understanding 
 
 11.7 Moving Window Functions
 
+-----
 
 Table 11-1: Types in datetime module
 
@@ -97,11 +72,6 @@ Table 11-4: Base time series frequencies (not comprehensive)
 
 Table 11-5. Resample method arguments
 
-
-
-----------
-
-
 ## Time Series Forecasting
 
 Time series forecasting (TSF) can broadly be categorized into the following categories:
@@ -112,6 +82,7 @@ Time series forecasting (TSF) can broadly be categorized into the following cate
 
 - Deep Learning: RNN, LSTM
 
+-----
 
 Making predictions about the future is called _extrapolation_ in the classical statistical handling of time series data.
 
@@ -125,12 +96,11 @@ An important distinction in forecasting is that the future is completely unavail
 
 TSA can be used to remove trend and/or seasonality components which can help with forecasting, but a literature review of similar TSF problems may be a better approach.
 
-
 ## Time Series Data Preparation
 
 The goal of time series forecasting is to make accurate predictions about the future.
 
-The fast and powerful methods that we rely on in machine learning (such as using train-test splits and k-fold cross validation) do not work in the case of time series data since they ignore the temporal components inherent in the problem [6][7].
+The fast and powerful methods that we rely on in machine learning (such as using train-test splits and k-fold cross validation) do not work in the case of time series data since they ignore the temporal components inherent in the problem [6], [7].
 
 NOTE: k-fold Cross Validation Does Not Work for Time Series Data.
 
@@ -152,7 +122,6 @@ In [5] the author discusses 4 such techniques that can be used to impute missing
 3. Rolling Statistics
 4. Interpolation
 
-
 ## Time Series Decomposition
 
 Time series analysis provides a body of techniques to better understand a dataset.
@@ -168,8 +137,6 @@ Perhaps the most useful of these is the _decomposition_ of a time series into fo
   4. Noise: The optional variability in the observations that cannot be explained by the model.
 
 All time series have a level, most have noise, and the trend and seasonality are optional.
-
-
 
 ## Forecast Performance Baseline
 
@@ -201,7 +168,6 @@ Three properties of a good technique for making a baseline forecast are:
 
 - Repeatable: A method that is deterministic which means that it produces an expected output given the same input.
 
-
 ## 5-Step Forecasting Task
 
 The 5 basic steps in a forecasting task are summarized by Hyndman and Athana­sopou­los in their book Forecasting: principles and practice. These steps are:
@@ -232,7 +198,6 @@ This 5-step process provides a strong overview from starting off with an idea or
 
 The focus of the process is on understanding the problem and fitting a good model.
 
-
 ## Error Metrics for Time Series Forecasting
 
 Some common error metrics used for Time Series Forecasting model assessment:
@@ -243,9 +208,6 @@ Some common error metrics used for Time Series Forecasting model assessment:
 - Mean Absolute Percentage Error
 - Mean Frequency Error
 
-
-
-
 ## Time Series using Keras
 
 [Timeseries forecasting for weather prediction](https://keras.io/examples/timeseries/timeseries_weather_forecasting)
@@ -254,13 +216,13 @@ Some common error metrics used for Time Series Forecasting model assessment:
 
 [Stock Market Predictions using Deep Learning](https://pub.towardsai.net/stock-market-predictions-using-deep-learning-9e471d9cbdb)
 
-
 ## AutoML
 
 [Forecasting Atmospheric CO2 with Python with Darts](https://towardsdatascience.com/forecasting-atmospheric-co2-concentration-with-python-c4a99e4cf142)
 
 [Darts Quickstart](https://unit8co.github.io/darts/quickstart/00-quickstart.html)
 
+-----
 
 [AutoGluon - Predicting Columns in a Table](https://auto.gluon.ai/stable/tutorials/tabular_prediction/tabular-quickstart.html)
 
@@ -269,8 +231,6 @@ Some common error metrics used for Time Series Forecasting model assessment:
 [How to Use AutoKeras for Classification and Regression](https://machinelearningmastery.com/autokeras-for-classification-and-regression/)
 
 [AutoKeras TimeSeriesForecaster](https://autokeras.com/tutorial/timeseries_forecaster/)
-
-
 
 ## Multivariate Time Series Forecasting with LSTMs
 
@@ -296,8 +256,6 @@ Some common error metrics used for Time Series Forecasting model assessment:
 - Tune Lag Size
 - Extensions
 
-
-
 ## References
 
 [1]: W. McKinney, Python for Data Analysis 2nd ed., Oreilly, ISBN: 978-1-491-95766-0, 2018.
@@ -314,6 +272,7 @@ Some common error metrics used for Time Series Forecasting model assessment:
 
 [7]: [Bias-Variance Tradeoff in Time Series](https://towardsdatascience.com/bias-variance-tradeoff-in-time-series-8434f536387a)
 
+-----
 
 [^tflow_optimize_pipeline]: <https://medium.com/@virtualmartire/optimizing-a-tensorflow-input-pipeline-best-practices-in-2022-4ade92ef8736> "Optimizing a TensorFlow Input Pipeline: Best Practices in 2022"
 
@@ -322,7 +281,6 @@ Some common error metrics used for Time Series Forecasting model assessment:
 [^accelerate_tflow_training]: <https://towardsdatascience.com/accelerate-your-training-and-inference-running-on-tensorflow-896aa963aa70> "Accelerate your training and inference running on Tensorflow"
 
 [^speedup_sklearn_training]: <https://medium.com/distributed-computing-with-ray/how-to-speed-up-scikit-learn-model-training-aaf17e2d1e1> "How to Speed up Scikit-Learn Model Training"
-
 
 [^gpu_keras_wandb]: <https://wandb.ai/authors/ayusht/reports/Using-GPUs-With-Keras-A-Tutorial-With-Code--VmlldzoxNjEyNjE> "Using GPUs With Keras and wandb: A Tutorial With Code"
 
